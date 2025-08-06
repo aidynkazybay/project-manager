@@ -1,0 +1,54 @@
+.projects-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 30px 0;
+
+  @media screen and (max-width: $screen-xs-max) {
+    gap: 15px;
+  }
+}
+
+.projects-empty {
+  margin: 30px 0;
+}
+
+.project-card {
+  @include card;
+  flex: 0 1 calc((100% - 60px) / 3);
+
+  @media screen and (max-width: $screen-sm-max) {
+    flex-basis: calc((100% - 30px) / 2);
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    flex-basis: 100%;
+  }
+}
+
+.project-card-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  transition: $base-transition;
+
+  &:hover {
+    color: $c-projects-list-title-hover;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 16px;
+  }
+}
+
+.project-card-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 16px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 14px;
+  }
+}

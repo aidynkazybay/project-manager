@@ -1,0 +1,64 @@
+.input {
+  @include form-field;
+  position: relative;
+  height: auto;
+}
+
+.bp6-input-group.bp6-intent-danger .bp6-input {
+  border-color: $c-form-field-error-border;
+  box-shadow: none;
+
+  &:focus {
+    border-color: $c-form-field-error-border;
+    box-shadow: none;
+    caret-color: $c-form-field-error-caret;
+    color: $c-form-field-error-text;
+  }
+}
+
+.password-input {
+  padding-right: 64px !important;
+}
+
+.bp6-input-group .bp6-input-action {
+  top: 50%;
+  transform: translateY(-50%);
+  margin-right: 20px;
+}
+
+.input-toggle-btn {
+  display: flex;
+}
+
+.input-toggle-btn-icon {
+  width: 100%;
+  max-width: 24px;
+  aspect-ratio: 1;
+  color: $c-form-field-icon;
+}
+
+.file-input-label {
+  width: 100%;
+  height: auto;
+}
+
+.file-input {
+  width: 100%;
+  padding: 10px 20px;
+}
+
+.bp6-file-upload-input {
+  height: auto;
+  background: none;
+  border: 1px solid $c-form-field-border;
+  border-radius: $base-border-radius;
+  box-shadow: none;
+  color: $c-form-field-text;
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 10px 20px;
+
+  &::after {
+    display: none;
+  }
+}

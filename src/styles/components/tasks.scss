@@ -1,0 +1,70 @@
+.tasks {
+  border: 1px dashed $c-tasks-border;
+}
+
+.tasks-empty {
+  margin-top: 30px;
+}
+
+.tasks-columns {
+  display: flex;
+
+  @media screen and (max-width: $screen-xs-max) {
+    flex-direction: column;
+  }
+}
+
+.tasks-column {
+  width: 100%;
+  border-left: 1px dashed $c-tasks-border;
+  padding: 30px;
+
+  &:first-child {
+    border-left-color: transparent;
+  }
+
+  @media screen and (max-width: $screen-sm-max) {
+    padding: 15px;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    border-left: none;
+    border-top: 1px dashed $c-tasks-border;
+
+    &:first-child {
+      border-top-color: transparent;
+    }
+  }
+}
+
+.tasks-column-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 32px;
+  padding: 8px;
+
+  @each $status, $color in $tasks-status-bg-map {
+    &[data-status="#{$status}"] {
+      background: $color;
+    }
+  }
+}
+
+.tasks-column-indicator {
+  @include indicator($c-tasks-heading-indicator-bg, $c-tasks-heading-indicator-text);
+}
+
+.tasks-column-title {
+  color: $c-tasks-heading-title;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.tasks-column-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 30px;
+}

@@ -1,0 +1,104 @@
+.pagination {
+  @include flex-between-center;
+  gap: 30px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+.pagination-controls {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    width: 100%;
+    gap: 5px;
+  }
+}
+
+.pagination-btn {
+  @include square(36px);
+  @include flex-center;
+  background-color: $c-pagination-button-bg;
+  border-radius: $base-border-radius;
+  color: $c-pagination-button-text;
+  transition: $base-transition;
+
+  &.active {
+    background-color: $c-pagination-button-active-bg;
+  }
+
+  &:disabled {
+    background-color: $c-pagination-button-disabled-bg;
+    cursor: default;
+  }
+
+  &:not(:disabled):hover {
+    background-color: $c-pagination-button-hover-bg;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    max-width: 28px;
+  }
+}
+
+.pagination-arrow {
+  @include square(24px);
+  color: $c-pagination-arrow;
+}
+
+.pagination-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    width: 100%;
+  }
+}
+
+.pagination-dropdown-label {
+  font-size: 20px;
+  font-weight: 500;
+
+  @media screen and (max-width: $screen-xs-max) {
+    display: none;
+  }
+}
+
+.pagination-dropdown-wrapper {
+  position: relative;
+}
+
+.pagination-dropdown-select {
+  appearance: none;
+  padding: 10px 36px 10px 10px;
+  border: 1px solid $c-pagination-dropdown-border;
+  border-radius: $base-border-radius;
+  cursor: pointer;
+  transition: $base-transition;
+
+  &:hover,
+  &:focus {
+    border-color: $c-pagination-dropdown-border-hover;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    padding: 8px 24px 8px 8px;
+  }
+}
+
+.pagination-dropdown-arrow {
+  @include square(16px);
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  color: $c-pagination-dropdown-arrow;
+  pointer-events: none;
+  transform: translateY(-50%);
+}

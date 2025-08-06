@@ -1,0 +1,112 @@
+@mixin square($size: 24px) {
+  width: 100%;
+  max-width: $size;
+  aspect-ratio: 1;
+}
+
+@mixin hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+@mixin show {
+  opacity: 1;
+  visibility: visible;
+}
+
+@mixin abs-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@mixin abs-full {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+@mixin fixed-full {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin flex-between-center {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@mixin surface {
+  background: $c-surface-bg;
+  border-radius: $base-border-radius;
+  box-shadow: $base-shadow;
+  padding: 30px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    padding: 15px;
+  }
+}
+
+@mixin card {
+  @include surface;
+  transition: scale $base-transition;
+
+  &:hover {
+    scale: 1.05;
+  }
+}
+
+@mixin indicator($indicator-bg, $indicator-text) {
+  @include flex-center;
+  @include square(32px);
+  background: $indicator-bg;
+  border-radius: 50%;
+  color: $indicator-text;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 10px;
+    max-width: 24px;
+  }
+}
+
+@mixin form-field {
+  background: transparent;
+  border: 1px solid $c-form-field-border;
+  border-radius: $base-border-radius;
+  box-shadow: none;
+  color: $c-form-field-text;
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 10px 20px;
+  transition: $base-transition;
+
+  &:focus {
+    border-color: $c-form-field-focus-border;
+    box-shadow: none;
+    caret-color: $c-form-field-focus-caret;
+  }
+
+  &::placeholder {
+    color: $c-form-field-placeholder-text;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 14px;
+  }
+}

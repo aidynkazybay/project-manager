@@ -1,0 +1,19 @@
+.page-heading {
+  @include flex-between-center;
+  @include surface;
+  gap: 100px;
+  padding: 20px 30px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    gap: 30px;
+  }
+
+  @media screen and (max-width: $screen-xs-min) {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+.page-heading-btn {
+  flex-shrink: 0;
+}

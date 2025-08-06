@@ -1,0 +1,36 @@
+.not-found {
+  @include flex-center;
+  min-height: 100vh;
+}
+
+.not-found-inner {
+  width: 100%;
+  max-width: 600px;
+  padding: 0 30px;
+  text-align: center;
+
+  @media screen and (max-width: $screen-xs-max) {
+    padding: 0 15px;
+  }
+}
+
+.not-found-subtitle {
+  margin-bottom: 16px;
+}
+
+.not-found-subtitle-icon {
+  height: 100%;
+  max-height: 50px;
+  color: $c-not-found-icon;
+  margin-right: 8px;
+  vertical-align: text-bottom;
+
+  @media screen and (max-width: $screen-xs-max) {
+    max-height: 36px;
+  }
+}
+
+.not-found-text {
+  color: $c-not-found-text;
+  margin-bottom: 16px;
+}

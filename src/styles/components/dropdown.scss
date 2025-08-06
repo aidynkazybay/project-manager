@@ -1,0 +1,46 @@
+.dropdown {
+  border: 1px solid $c-form-field-border;
+  border-radius: $base-border-radius;
+  cursor: pointer;
+  font: inherit;
+  padding: 10px 20px;
+
+  &.error {
+    border-color: $c-form-field-error-border;
+  }
+}
+
+.dropdown-menu {
+  max-height: 200px;
+  padding: 15px 0;
+  overflow-y: auto;
+}
+
+.dropdown-menu-item {
+  color: $c-form-field-text;
+  line-height: 1.5;
+  padding: 8px 28px 8px 20px;
+  transition: 0.1s linear;
+
+  &.bp6-active {
+    color: $c-dropdown-option-active-text;
+    background: $c-dropdown-option-active-bg;
+  }
+
+  &:hover {
+    color: $c-dropdown-option-hover-text;
+    background: $c-dropdown-option-hover-bg;
+  }
+}
+
+.dropdown-btn {
+  color: $c-form-field-text;
+}
+
+.dropdown-popover {
+  background: none;
+  border: 1px solid $c-form-field-border;
+  border-radius: $base-border-radius;
+  box-shadow: $base-shadow;
+  overflow: hidden;
+}

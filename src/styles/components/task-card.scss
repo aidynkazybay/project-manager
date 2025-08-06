@@ -1,0 +1,40 @@
+.task-card {
+  @include card;
+  cursor: grab;
+  touch-action: none;
+
+  &.isDragging {
+    cursor: grabbing;
+  }
+}
+
+.task-card-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  transition: $base-transition;
+
+  &:hover {
+    color: $c-task-card-title-hover;
+  }
+}
+
+.task-card-description {
+  margin: 24px 0;
+}
+
+.task-card-deadline {
+  display: flex;
+  gap: 8px;
+  color: $c-task-card-deadline;
+}
+
+.task-card-deadline-icon {
+  max-width: 24px;
+}
+
+.task-card-deadline-text-prefix {
+  &::after {
+    content: " ";
+  }
+}

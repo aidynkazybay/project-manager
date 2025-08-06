@@ -1,0 +1,250 @@
+.task-details-header,
+.task-details-content,
+.task-files {
+  @include surface;
+  margin-bottom: 30px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    margin-bottom: 15px;
+  }
+}
+
+.task-details-description {
+  margin-bottom: 30px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    margin-bottom: 15px;
+  }
+}
+
+.task-details-description-title {
+  margin-bottom: 16px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    margin-bottom: 8px;
+  }
+}
+
+.task-details-description-text {
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 14px;
+  }
+}
+
+.task-info-row-label {
+  font-size: 20px;
+  font-weight: 700;
+
+  &::after {
+    content: ":";
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 16px;
+  }
+}
+
+.task-info-row-value {
+  &::before,
+  &::after {
+    content: " ";
+  }
+}
+
+.task-info-row-action-btn {
+  font-size: 10px;
+
+  &::before {
+    content: "[";
+  }
+
+  &::after {
+    content: "]";
+  }
+
+  &:hover {
+    color: $c-primary;
+    text-decoration: underline;
+  }
+}
+
+.task-files-header {
+  @include flex-between-center;
+  gap: 30px;
+  margin-bottom: 30px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+.task-files-group {
+  &:not(:last-child) {
+    margin-bottom: 30px;
+  }
+}
+
+.task-files-group-title {
+  margin-bottom: 16px;
+}
+
+.task-files-empty {
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 14px;
+  }
+}
+
+.task-files-imgs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.task-files-img-wrapper {
+  @include square(250px);
+  position: relative;
+
+  &::after {
+    @include abs-full;
+    @include hide;
+    content: "";
+    background: $c-task-file-img-hover-bg;
+    pointer-events: none;
+    transition: $base-transition;
+  }
+
+  &:hover {
+    &::after,
+    .task-files-img-delete-icon {
+      @include show;
+    }
+  }
+}
+
+.task-files-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: zoom-in;
+}
+
+.task-files-img-delete-icon {
+  @include square(36px);
+  @include hide;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: $c-task-img-delete-icon-bg;
+  border-radius: 50%;
+  color: $c-error;
+  cursor: pointer;
+  padding: 8px;
+  transition: $base-transition;
+  z-index: 1;
+}
+
+.task-files-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.task-files-item {
+  flex: 0 1 calc(50% - 15px);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: $c-task-file-bg;
+  border-radius: $base-border-radius;
+  padding: 10px 20px;
+  transition: $base-transition;
+
+  &:hover {
+    background: $c-task-file-hover-bg;
+    color: $c-task-file-hover;
+  }
+}
+
+.task-files-item-icon {
+  @include square(28px);
+
+  &.delete-icon {
+    color: $c-error;
+    cursor: pointer;
+  }
+}
+
+.task-files-item-name {
+  flex: 1;
+  color: inherit;
+  text-align: left;
+}
+
+.task-comments {
+  @include surface;
+}
+
+.task-comments-form {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid $c-task-comments-divider;
+  padding-bottom: 30px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    padding-bottom: 15px;
+  }
+}
+
+.task-comments-form-btn {
+  align-self: flex-end;
+}
+
+.task-comments-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 30px 0;
+
+  @media screen and (max-width: $screen-xs-max) {
+    margin: 15px 0;
+  }
+}
+
+.task-comments-title-indicator {
+  @include indicator($c-task-comments-title-indicator-bg, $c-task-comments-title-indicator-text);
+}
+
+.task-comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.task-comment {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.task-comment-avatar {
+  max-width: 32px;
+}
+
+.task-comment-header {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.task-comment-author {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.task-comment-date {
+  color: $c-task-comment-date;
+  font-size: 14px;
+}

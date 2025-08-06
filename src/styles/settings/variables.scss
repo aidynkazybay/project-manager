@@ -1,0 +1,36 @@
+// fonts
+$font-family-primary: "Open Sans", sans-serif;
+
+// break-points
+$screen-xs: 390px;
+$screen-xs-min: $screen-xs;
+$screen-sm: 768px;
+$screen-sm-min: $screen-sm;
+$screen-md: 992px;
+$screen-md-min: $screen-md;
+$screen-lg: 1200px;
+$screen-lg-min: $screen-lg;
+$screen-lg-max: 1440px;
+$screen-xs-max: ($screen-sm-min - 1);
+$screen-sm-max: ($screen-md-min - 1);
+$screen-md-max: ($screen-lg-min - 1);
+
+// container
+$container-width: 1200px;
+$container-padding-x: 15px;
+
+// shadow
+$base-shadow: 0 5px 5px 0 $c-shadow;
+
+// border radius
+$base-border-radius: 10px;
+
+// transition
+$base-transition: 0.2s ease-in-out;
+
+// tasks
+$tasks-status-bg-map: (
+  to-do: $c-task-status-bg-to-do,
+  in-progress: $c-task-status-bg-in-progress,
+  done: $c-task-status-bg-done,
+);

@@ -1,0 +1,9 @@
+textarea.textarea {
+  @include form-field;
+  width: 100%;
+}
+
+.bp6-input.bp6-intent-danger {
+  border-color: $c-form-field-error-border;
+  box-shadow: none;
+}

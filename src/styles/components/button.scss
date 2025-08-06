@@ -1,0 +1,38 @@
+.btn {
+  background-color: $c-btn-bg;
+  border: 1px solid $c-btn-border;
+  border-radius: $base-border-radius;
+  color: $c-btn-text;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 10px 20px;
+  transition: $base-transition;
+
+  &:not(:disabled):hover {
+    background-color: $c-btn-hover-bg;
+    border-color: $c-btn-hover-border;
+    color: $c-btn-hover-text;
+  }
+
+  &:disabled {
+    background-color: $c-btn-disabled-bg;
+    border-color: $c-btn-disabled-border;
+    color: $c-btn-disabled-text;
+    cursor: not-allowed;
+  }
+
+  &--small {
+    padding: 5px 20px;
+  }
+
+  &--outlined {
+    background-color: $c-btn-outlined-bg;
+    border-color: $c-btn-outlined-border;
+    color: $c-btn-outlined-text;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+}

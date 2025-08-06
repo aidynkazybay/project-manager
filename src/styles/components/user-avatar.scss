@@ -1,0 +1,4 @@
+.user-avatar-img {
+  @include square(48px);
+  cursor: pointer;
+}

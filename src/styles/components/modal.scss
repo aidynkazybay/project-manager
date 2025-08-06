@@ -1,0 +1,32 @@
+.modal {
+  background: $c-modal-bg;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.modal-body {
+  padding: 30px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    padding: 15px;
+  }
+}
+
+.bp6-dialog-header {
+  background: none;
+  padding: 16px 30px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    padding: 15px;
+  }
+
+  .bp6-heading {
+    color: inherit;
+    font-size: 18px;
+    font-weight: 700;
+
+    @media screen and (max-width: $screen-xs-max) {
+      font-size: 16px;
+    }
+  }
+}

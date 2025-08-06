@@ -1,0 +1,38 @@
+.bp6-toast {
+  align-items: center;
+  border-radius: $base-border-radius;
+  box-shadow: $base-shadow;
+  padding: 0 10px;
+
+  &.bp6-intent-success {
+    background-color: $c-toast-success-bg;
+
+    .bp6-icon:first-child {
+      color: $c-toast-success-icon;
+    }
+
+    .bp6-toast-message {
+      color: $c-toast-success-text;
+    }
+  }
+
+  &.bp6-intent-danger {
+    background-color: $c-toast-error-bg;
+
+    .bp6-icon:first-child {
+      color: $c-toast-error-icon;
+    }
+
+    .bp6-toast-message {
+      color: $c-toast-error-text;
+    }
+  }
+
+  .bp6-toast-message {
+    padding: 15px;
+  }
+}
+
+.bp6-toast-container.bp6-toast-container-inline {
+  position: fixed;
+}

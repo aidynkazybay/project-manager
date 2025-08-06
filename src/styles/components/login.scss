@@ -1,0 +1,36 @@
+.login {
+  @include flex-center;
+  min-height: 100vh;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 450px;
+  background-color: $c-login-card-bg;
+  border-radius: $base-border-radius;
+  box-shadow: $base-shadow;
+  margin: 30px 15px;
+  padding: 30px;
+
+  @media screen and (max-width: $screen-xs-min) {
+    padding: 20px;
+  }
+}
+
+.login-logo {
+  margin: 0 auto;
+
+  @media screen and (max-width: $screen-xs-max) {
+    max-width: 150px;
+  }
+}
+
+.login-title {
+  margin: 24px 0;
+  text-align: center;
+}
+
+.login-form-btn {
+  width: 100%;
+  margin-top: 24px;
+}

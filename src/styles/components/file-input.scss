@@ -1,0 +1,157 @@
+.file-input-dropzone {
+  background: $c-file-input-dropzone-bg;
+  border: 2px dashed $c-file-input-dropzone-border;
+  border-radius: $base-border-radius;
+  cursor: pointer;
+  padding: 20px;
+  text-align: center;
+  transition: $base-transition;
+
+  &:hover {
+    background: $c-file-input-dropzone-hover-bg;
+    border-color: $c-file-input-dropzone-hover-border;
+  }
+
+  &.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+}
+
+.file-input-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.file-input-placeholder-icon {
+  color: $c-file-input-dropzone-placeholder-icon;
+  max-width: 75px;
+}
+
+.file-input-placeholder-text {
+  line-height: 1;
+}
+
+.file-input-placeholder-btn {
+  font-size: 14px;
+}
+
+.file-input-group {
+  margin-top: 12px;
+}
+
+.file-input-group-title {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 4px 8px;
+}
+
+.file-input-imgs {
+  @include flex-center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.file-input-img-wrapper {
+  @include square(80px);
+  position: relative;
+  background-color: $c-file-input-img-wrapper-bg;
+  border: 1px solid $c-file-input-img-wrapper-border;
+  border-radius: $base-border-radius;
+  cursor: zoom-in;
+  overflow: hidden;
+
+  &::after {
+    @include abs-full;
+    @include hide;
+    content: "";
+    background: rgba($c-black, 0.3);
+    pointer-events: none;
+    transition: $base-transition;
+  }
+
+  &:hover {
+    &::after {
+      @include show;
+    }
+
+    .file-input-img-btn {
+      @include show;
+    }
+  }
+}
+
+.file-input-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.file-input-img-btn {
+  @include flex-center;
+  @include square(24px);
+  @include hide;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: $c-file-input-img-btn-bg;
+  border-radius: 50%;
+  color: $c-file-input-img-btn;
+  cursor: pointer;
+  z-index: 1;
+  transition: $base-transition;
+}
+
+.file-input-img-btn-icon {
+  width: 50%;
+}
+
+.file-input-files {
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.file-input-file {
+  @include flex-between-center;
+  position: relative;
+  gap: 16px;
+  background: $c-file-input-file-bg;
+  border-radius: 5px;
+  font-size: 14px;
+  padding: 8px 12px;
+  transition: $base-transition;
+
+  &:not(:last-child) {
+    margin-bottom: 5px;
+  }
+
+  &:hover {
+    background: $c-file-input-file-hover-bg;
+
+    .file-input-file-close-btn {
+      @include show;
+    }
+  }
+}
+
+.file-input-file-name {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-input-file-close-btn {
+  @include square(24px);
+  @include hide;
+  display: flex;
+  background: $c-file-input-file-btn-bg;
+  border-radius: 50%;
+  color: $c-file-input-file-btn;
+  padding: 6px;
+  transition: $base-transition;
+}

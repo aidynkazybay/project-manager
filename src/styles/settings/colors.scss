@@ -1,0 +1,214 @@
+// neutral colors
+$c-white: #FFFFFF;
+$c-black: #000000;
+
+// light colors
+$c-light-gray: #F8F9FA;
+$c-light-lavender: #F3F0F9;
+$c-soft-pink: #FFEDF0;
+$c-pale-yellow: #FFF9E6;
+$c-mint-green: #D7FDE2;
+
+// dark colors
+$c-dark-brown: #312A2A;
+$c-charcoal: #333333;
+$c-medium-gray: #888888;
+$c-cool-gray: #9DA1A5;
+$c-slate-gray: #7C8085;
+$c-steel-gray: #707070;
+$c-silver-gray: #999999;
+$c-graphite-gray: #777777;
+
+// bright colors
+$c-bright-green: #09BD3C;
+$c-bright-rose: #FC2E53;
+$c-amber: #FFBF00;
+$c-deep-purple: #4D06A5;
+$c-soft-purple: #886CC0;
+$c-dusty-purple: #523F69;
+$c-midnight-purple: #360474;
+
+// semantic colors
+$c-primary: $c-deep-purple;
+$c-primary-hover: $c-midnight-purple;
+
+$c-text-primary: $c-dark-brown;
+$c-text-secondary: $c-cool-gray;
+
+$c-surface-bg: $c-white;
+
+$c-success: $c-bright-green;
+$c-error: $c-bright-rose;
+$c-warning: $c-amber;
+
+$c-on-error: $c-white;
+
+$c-shadow: rgba($c-dusty-purple, 0.1);
+
+// page colors
+$c-page-bg: $c-light-lavender;
+$c-page-text: $c-text-primary;
+
+// scrollbar colors
+$c-scrollbar-bg: $c-silver-gray;
+$c-scrollbar-hover-bg: $c-graphite-gray;
+
+// button colors
+$c-btn-bg: $c-primary;
+$c-btn-border: $c-primary;
+$c-btn-text: $c-white;
+
+$c-btn-hover-bg: $c-primary-hover;
+$c-btn-hover-border: $c-primary-hover;
+$c-btn-hover-text: $c-white;
+
+$c-btn-disabled-bg: $c-soft-purple;
+$c-btn-disabled-border: $c-soft-purple;
+$c-btn-disabled-text: $c-white;
+
+$c-btn-outlined-bg: transparent;
+$c-btn-outlined-border: $c-primary;
+$c-btn-outlined-text: $c-primary;
+
+// form field colors
+$c-form-field-border: $c-cool-gray;
+$c-form-field-text: $c-slate-gray;
+$c-form-field-placeholder-text: $c-cool-gray;
+$c-form-field-icon: $c-slate-gray;
+
+$c-form-field-focus-border: $c-primary;
+$c-form-field-focus-caret: $c-primary;
+
+$c-form-field-error-caret: $c-error;
+$c-form-field-error-border: $c-error;
+$c-form-field-error-text: $c-error;
+
+// dropdown colors
+$c-dropdown-option-hover-bg: $c-primary;
+$c-dropdown-option-hover-text: $c-white;
+
+$c-dropdown-option-active-bg: $c-primary;
+$c-dropdown-option-active-text: $c-white;
+
+// file input
+$c-file-input-img-wrapper-bg: $c-light-lavender;
+$c-file-input-img-wrapper-border: rgba($c-cool-gray, 0.3);
+$c-file-input-img-btn: $c-black;
+$c-file-input-img-btn-bg: $c-white;
+
+$c-file-input-dropzone-bg: $c-light-lavender;
+$c-file-input-dropzone-border: rgba($c-cool-gray, 0.5);
+$c-file-input-dropzone-hover-bg: rgba($c-cool-gray, 0.25);
+$c-file-input-dropzone-hover-border: $c-cool-gray;
+$c-file-input-dropzone-placeholder-icon: rgba($c-primary, 0.15);
+
+$c-file-input-file-bg: $c-light-lavender;
+$c-file-input-file-hover-bg: rgba($c-cool-gray, 0.3);
+$c-file-input-file-btn: $c-charcoal;
+$c-file-input-file-btn-bg: rgba($c-cool-gray, 0.5);
+
+// toast colors
+$c-toast-success-bg: $c-success;
+$c-toast-success-text: $c-white;
+$c-toast-success-icon: $c-white;
+
+$c-toast-error-bg: $c-error;
+$c-toast-error-text: $c-white;
+$c-toast-error-icon: $c-white;
+
+// modal colors
+$c-modal-bg: $c-white;
+
+// card colors
+$c-card-bg: $c-white;
+$c-card-hover-shadow: rgba($c-black, 0.1);
+
+// page heading colors
+$c-page-heading-bg: $c-white;
+
+// loader
+$c-loader-bg: rgba($c-black, 0.1);
+$c-loader-spinner: $c-primary;
+
+// image preview
+$c-image-preview-overlay: rgba($c-charcoal, 0.95);
+$c-image-preview-header: $c-white;
+$c-image-preview-header-bg: $c-black;
+$c-image-preview-btn-hover-bg: $c-steel-gray;
+
+// pagination
+$c-pagination-button-bg: $c-primary;
+$c-pagination-button-text: $c-white;
+$c-pagination-button-disabled-bg: $c-soft-purple;
+$c-pagination-button-hover-bg: $c-primary-hover;
+$c-pagination-button-active-bg: $c-primary-hover;
+$c-pagination-arrow: $c-white;
+
+$c-pagination-dropdown-border: $c-cool-gray;
+$c-pagination-dropdown-border-hover: $c-primary;
+$c-pagination-dropdown-border-focus: $c-primary;
+$c-pagination-dropdown-arrow: $c-text-primary;
+
+// header colors
+$c-header-bg: $c-white;
+
+$c-header-avatar-menu-item-text: $c-cool-gray;
+$c-header-avatar-menu-item-hover-bg: $c-light-gray;
+$c-header-avatar-menu-item-hover-text: $c-primary;
+$c-header-avatar-menu-item-icon-profile: $c-primary;
+$c-header-avatar-menu-item-icon-logout: $c-error;
+
+// not found page colors
+$c-not-found-text: $c-medium-gray;
+$c-not-found-icon: $c-warning;
+
+// login page colors
+$c-login-card-bg: $c-white;
+
+// profile
+$c-profile-border: rgba($c-cool-gray, 0.5);
+
+$c-profile-avatar-action: $c-cool-gray;
+$c-profile-avatar-action-hover: $c-primary;
+
+$c-profile-link: $c-graphite-gray;
+$c-profile-link-hover: $c-primary;
+
+$c-profile-task-title: $c-black;
+$c-profile-task-title-hover: $c-primary;
+$c-profile-task-link-hover: $c-primary;
+$c-profile-task-caption: $c-slate-gray;
+$c-profile-task-status: $c-white;
+
+// projects list colors
+$c-projects-list-title-hover: $c-primary;
+
+// project details colors
+$c-project-details-tasks-border: $c-medium-gray;
+
+// tasks colors
+$c-tasks-border: $c-black;
+$c-tasks-heading-title: $c-white;
+$c-tasks-heading-indicator-bg: $c-white;
+$c-tasks-heading-indicator-text: $c-text-primary;
+
+$c-task-status-bg-to-do: $c-primary;
+$c-task-status-bg-in-progress: $c-warning;
+$c-task-status-bg-done: $c-success;
+
+// task card colors
+$c-task-card-title-hover: $c-primary;
+$c-task-card-deadline: $c-cool-gray;
+
+// task details colors
+$c-task-comment-date: $c-text-secondary;
+$c-task-comments-divider: $c-cool-gray;
+$c-task-comments-title-indicator-bg: $c-primary;
+$c-task-comments-title-indicator-text: $c-white;
+
+$c-task-img-delete-icon-bg: $c-white;
+
+$c-task-file-bg: $c-light-lavender;
+$c-task-file-hover: $c-primary;
+$c-task-file-hover-bg: rgba($c-cool-gray, 0.3);
+$c-task-file-img-hover-bg: rgba($c-black, 0.5);

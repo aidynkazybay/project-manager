@@ -1,0 +1,16 @@
+.loader {
+  @include fixed-full;
+  @include flex-center;
+  background: $c-loader-bg;
+}
+
+.loader-spinner {
+  width: 100%;
+  max-width: 75px;
+  aspect-ratio: 1;
+  animation: spin 2s linear infinite;
+  border: 10px solid transparent;
+  border-left-color: $c-loader-spinner;
+  border-right-color: $c-loader-spinner;
+  border-radius: 50%;
+}

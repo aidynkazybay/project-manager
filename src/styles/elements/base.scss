@@ -1,0 +1,26 @@
+body {
+  background-color: $c-page-bg;
+  color: $c-page-text;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: $font-family-primary;
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $c-scrollbar-bg;
+  border-radius: $base-border-radius;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: $c-scrollbar-hover-bg;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

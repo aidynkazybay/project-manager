@@ -1,0 +1,42 @@
+.img-preview {
+  @include fixed-full;
+  @include flex-center;
+  background: $c-image-preview-overlay;
+  cursor: zoom-out;
+  z-index: 100;
+}
+
+.img-preview-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background: $c-image-preview-header-bg;
+  padding-left: 10px;
+}
+
+.img-preview-btn {
+  @include flex-center;
+  @include square(50px);
+  color: $c-image-preview-header;
+  transition: $base-transition;
+
+  &:hover {
+    background: $c-image-preview-btn-hover-bg;
+    color: $c-image-preview-header;
+  }
+}
+
+.img-preview-btn-icon {
+  @include square(40%);
+}
+
+.img-preview-img {
+  max-width: 90%;
+  max-height: 90%;
+  cursor: default;
+  user-select: none;
+}

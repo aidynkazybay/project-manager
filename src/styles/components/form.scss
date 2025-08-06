@@ -1,0 +1,47 @@
+.bp6-form-group label.bp6-label {
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 8px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 14px;
+  }
+}
+
+.bp6-form-group.bp6-intent-danger .bp6-form-helper-text {
+  color: $c-form-field-error-text;
+}
+
+.bp6-form-group .bp6-form-helper-text {
+  font-size: 14px;
+  margin-top: 8px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 12px;
+  }
+}
+
+.bp6-input.bp6-intent-danger:focus {
+  border-color: $c-form-field-error-border;
+  box-shadow: none;
+  caret-color: $c-form-field-error-caret;
+  color: $c-form-field-error-text;
+}
+
+.form-field {
+  margin-bottom: 24px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    margin-bottom: 16px;
+  }
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    gap: 8px;
+  }
+}

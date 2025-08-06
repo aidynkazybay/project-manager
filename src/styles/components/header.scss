@@ -1,0 +1,144 @@
+.header {
+  position: sticky;
+  top: 0;
+  background-color: $c-header-bg;
+  box-shadow: $base-shadow;
+  z-index: 10;
+}
+
+.header-inner {
+  @include flex-between-center;
+  gap: 30px;
+  padding: 15px 0;
+
+  @media screen and (max-width: $screen-xs-max) {
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px 0;
+  }
+}
+
+.header-top {
+  display: contents;
+
+  @media screen and (max-width: $screen-xs-max) {
+    @include flex-between-center;
+    width: 100%;
+  }
+}
+
+.header-bottom {
+  display: contents;
+
+  @media screen and (max-width: $screen-xs-max) {
+    width: 100%;
+    display: block;
+  }
+}
+
+.header-logo {
+  flex-shrink: 0;
+  max-width: 125px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    max-width: 100px;
+  }
+}
+
+.header-avatar {
+  flex-shrink: 0;
+  order: 1;
+
+  span.bp6-popover-target {
+    display: flex;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    max-width: 40px;
+  }
+}
+
+.header-avatar-menu {
+  min-width: 200px;
+  padding: 15px 0;
+}
+
+.header-avatar-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: $c-header-avatar-menu-item-text;
+  padding: 8px 28px;
+  transition: 0.1s ease-in-out;
+
+  &:hover {
+    background-color: $c-header-avatar-menu-item-hover-bg;
+    color: $c-header-avatar-menu-item-hover-text;
+  }
+
+  .bp6-menu-item-icon {
+    @include square(18px);
+    display: flex;
+    margin: 0;
+  }
+}
+
+.header-avatar-menu-icon {
+  &.profile {
+    color: $c-header-avatar-menu-item-icon-profile;
+  }
+
+  &.logout {
+    color: $c-header-avatar-menu-item-icon-logout;
+  }
+}
+
+.header-search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.header-search-select {
+  width: 100%;
+  max-width: 400px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    max-width: none;
+  }
+}
+
+.header-search-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: 1px solid $c-form-field-border;
+  border-radius: $base-border-radius;
+  padding: 10px 20px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+}
+
+.header-search-input {
+  flex: 1;
+
+  &::placeholder {
+    color: $c-form-field-placeholder-text;
+  }
+}
+
+.header-search-btn {
+  @include square(24px);
+  display: flex;
+  padding: 4px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    max-width: 16px;
+    padding: 0;
+  }
+}
